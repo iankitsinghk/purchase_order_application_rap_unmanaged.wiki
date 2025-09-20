@@ -54,3 +54,9 @@
 | ITEM_TOTAL     |     | CURR(15,2)  | Total Item Amount         |
 | ITEM_STATUS    |     | CHAR(10)    | Status (NEW/APPROVED)     |
 | DELIVERY_DATE  |     | DATS        | Delivery Date             |
+
+---
+
+## 📸 Service Binding Screenshot
+
+![Schema](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/service_binding.png)

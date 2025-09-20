@@ -57,6 +57,6 @@
 
 ---
 
-## 📸 Service Binding Screenshot
+## 📸 Relational Schema
 
-![Schema](https://raw.githubusercontent.com/iAnkitSinghK/fleet-management-system-abap-rap-v1/main/src/assets/service_binding.png)
+![Schema](https://github.com/iankitsinghk/purchase_order_application_rap_unmanaged/blob/main/assets/PO_App(schema).png)
